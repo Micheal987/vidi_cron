@@ -1,0 +1,21 @@
+[package]
+name = "vidi_cron"
+version = "0.1.0"
+edition = "2024"
+
+[workspace.dependencies]
+cron = "0.16.0"
+vidi = "0.1.0"
+tokio = { version = "1.52.3", features = ["full"] }
+chrono = "0.4.44"
+futures-lite = "2.6.1"
+async-trait = "0.1.89"
+smol = "2.0.2"
+[dependencies]
+cron = { workspace = true }
+vidi = { workspace = true }
+tokio = { workspace = true }
+chrono = { workspace = true }
+smol = { workspace = true }
+async-trait = { workspace = true }
+futures-lite = { workspace = true }
